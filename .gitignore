@@ -1,0 +1,11 @@
+# 개인정보·서버 파일이 실수로 올라가지 않게 막음
+data/
+*.db
+*.db-*
+*.sqlite*
+*.enc
+config.json
+admin*.html
+server.js
+*.log
+.DS_Store
