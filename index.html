@@ -425,6 +425,9 @@ ul.plain{margin:0;padding-left:1.2em}ul.plain li{margin:4px 0}
 table{width:100%;border-collapse:collapse;font-size:15px}
 th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
 th{font-weight:700}
+th,td{word-break:keep-all;overflow-wrap:break-word}
+tr>th:first-child{white-space:nowrap;padding-right:14px}
+.price tr>th:first-child{white-space:normal}
 td.n{text-align:right;white-space:nowrap}
 /* 질문 */
 .faqg{display:grid;gap:8px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,26em),1fr));align-items:start}.fq h3{margin:22px 0 2px;color:var(--red);font-size:15px;letter-spacing:.02em}
@@ -607,7 +610,7 @@ footer .blank{color:#a59d93;border-color:#6a6157}
       </table></div>
       </div>
     <div class="pan"><h3>대표 가격</h3>
-      <div class="scroll"><table>
+      <div class="scroll"><table class="price">
         <tr><th>외도 의심 사실 확인 (1일 조사 기준)</th><td class="n">60만원부터</td></tr>
         <tr><th>가출한 가족 소재 파악 (1일 조사 기준)</th><td class="n">60만원부터</td></tr>
         <tr><th>보유 자료 정리 보고서</th><td class="n">30만원부터</td></tr>
