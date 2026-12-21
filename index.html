@@ -352,7 +352,11 @@ a{color:inherit}
 .menu a{flex:none;color:#cfc8bd;text-decoration:none;padding:10px;font-size:15px;min-height:44px;display:flex;align-items:center}
 .menu a:hover{color:#fff}
 .cta{flex:none;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:10px 16px;min-height:44px;display:flex;align-items:center;border-radius:2px}
+.acts{display:flex;gap:8px;flex:none;margin-left:auto}
+.cta.mine{background:transparent;color:var(--moon);border:1px solid #8a8178}
+.cta.mine:hover{border-color:var(--moon)}
 @media(max-width:760px){.menu{order:3;flex-basis:100%}.top .wrap{padding-block:6px}}
+@media(max-width:420px){.logo .lt{display:none}.logo{font-size:17px}.acts{gap:6px}.cta{padding:8px 10px;font-size:14px}}
 /* 첫 화면 */
 .hero{background:var(--night);color:var(--moon);padding-top:clamp(32px,5vw,64px);padding-bottom:0}
 .hero .wrap{display:grid;gap:12px 40px;align-items:end}
@@ -476,11 +480,11 @@ footer .blank{color:#a59d93;border-color:#6a6157}
 <header class="top"><div class="wrap">
   <a class="logo" href="#top" aria-label="레이븐 탐정사무소 처음으로">
     <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#c8371e"/><path d="M7 18c2-6 8-8 13-5l6-2-4 4c0 5-5 8-10 7l-5 3 2-4c-1-1-2-2-2-3z" fill="#141210"/><circle cx="12" cy="16" r="1.3" fill="#ece8e2"/></svg>
-    레이븐 탐정사무소</a>
+    레이븐<span class="lt"> 탐정사무소</span></a>
   <nav class="menu" aria-label="홈페이지 메뉴">
-    <a href="#service">하는 일</a><a href="#safe">안심 상담</a><a href="#steps">진행 5단계</a><a href="#prep">상담 준비</a><a href="#no">조사 방법</a><a href="#cost">비용·환불</a><a href="#faq">자주 묻는 질문</a><a href="#map">상담 방식·위치</a><a href="https://api.ravenconan.com/portal">의뢰인 전용</a>
+    <a href="#service">하는 일</a><a href="#safe">안심 상담</a><a href="#steps">진행 5단계</a><a href="#prep">상담 준비</a><a href="#no">조사 방법</a><a href="#cost">비용·환불</a><a href="#faq">자주 묻는 질문</a><a href="#map">상담 방식·위치</a>
   </nav>
-  <a class="cta" href="#contact">상담 신청</a>
+  <div class="acts"><a class="cta mine" href="https://api.ravenconan.com/portal" title="계약하신 분: 사건번호와 PIN으로 견적·계약서·보고서 확인">내 의뢰 확인</a><a class="cta" href="#contact">상담 신청</a></div>
 </div></header>
 
 <main id="top">
