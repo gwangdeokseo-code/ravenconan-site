@@ -332,7 +332,8 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+h1,h2,h3,summary{text-wrap:balance}
 .band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
 h1,h2{font-weight:900;letter-spacing:-.02em;line-height:1.1;text-wrap:balance;margin:0 0 12px}
@@ -398,6 +399,7 @@ a{color:inherit}
 /* 공통 블록 */
 .pan{background:var(--pan);border:1px solid var(--line);padding:clamp(18px,2.4vw,28px)}
 .cols{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,18em),1fr))}
+@media(min-width:1000px){.safe .cols{grid-template-columns:repeat(3,1fr)}}
 .eg{font-size:14px;color:var(--mut);border-top:1px dashed var(--line);padding-top:10px;margin-top:12px}
 .blank{color:var(--mut);border-bottom:1.5px dashed var(--mut);white-space:nowrap}
 ul.plain{margin:0;padding-left:1.2em}ul.plain li{margin:4px 0}
