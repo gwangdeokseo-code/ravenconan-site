@@ -734,7 +734,7 @@ footer .blank{color:#a59d93;border-color:#6a6157}
 <section class="band" id="contact"><div class="wrap">
   <h2>상담 신청</h2>
   <div class="btns" style="margin:4px 0 6px"><a class="btn fill" data-ch="kakao" href="#contact">카카오톡으로 상담 신청</a><a class="btn line" data-ch="tg" href="#contact">텔레그램으로 상담 신청</a></div>
-  <p class="chnote">카카오톡 채널·텔레그램 아이디: <span class="blank">개설 후 연결</span> · 그 전에는 아래 양식으로 남겨 주세요.</p>
+  <p class="chnote">텔레그램: <a href="https://t.me/Raven_Conan" target="_blank" rel="noopener">@Raven_Conan</a> · 카카오톡 채널: <span class="blank">개설 후 연결</span> · 아래 양식으로 남기셔도 됩니다.</p>
   <p class="lead">카카오톡 채널이나 텔레그램으로 먼저 상담 신청을 남겨 주시면 가장 빠릅니다. 이 양식으로 문의를 남기셔도 레이븐이 직접 연락드립니다. 통화로 사정을 간단히 듣고, 만날 장소와 시간을 함께 정합니다. 남겨 주신 내용은 상담 목적에만 쓰고, 의뢰하지 않으시면 바로 지웁니다.</p>
   <div class="cols" style="align-items:start">
     <form class="pan" id="f" novalidate>
@@ -761,7 +761,7 @@ footer .blank{color:#a59d93;border-color:#6a6157}
         <h3>연락처</h3>
         <div class="scroll"><table>
           <tr><th>카카오톡 채널</th><td><span class="blank">개설 후 기재</span></td></tr>
-          <tr><th>텔레그램</th><td><span class="blank">개설 후 기재</span></td></tr>
+          <tr><th>텔레그램</th><td><a href="https://t.me/Raven_Conan" target="_blank" rel="noopener">@Raven_Conan</a></td></tr>
           <tr><th>계약 후 연락</th><td>의뢰인 전용 페이지에서 견적서·계약서·보고서를 주고받습니다. 이메일은 받지 않습니다.</td></tr>
           <tr><th>상담 시간</th><td>매일 오전 9시 ~ 오후 9시 (연중무휴)</td></tr>
           <tr><th>만나는 곳</th><td>의뢰인이 정한 장소로 찾아갑니다</td></tr>
@@ -852,7 +852,7 @@ footer .blank{color:#a59d93;border-color:#6a6157}
 </script>
 <script>
 // 카카오톡 채널·텔레그램 주소가 생기면 여기 두 칸만 채우면 모든 상담 신청 버튼이 그 주소로 연결됩니다.
-const CH={kakao:'',tg:''};
+const CH={kakao:'',tg:'https://t.me/Raven_Conan'};
 for(const a of document.querySelectorAll('[data-ch]')){const u=CH[a.dataset.ch];if(u){a.href=u;a.target='_blank';a.rel='noopener'}}
 </script>
 </body>
