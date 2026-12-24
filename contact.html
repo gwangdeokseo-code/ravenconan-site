@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>상담 신청과 상담 방식·위치 | 레이븐 탐정사무소</title>
+<link rel="canonical" href="https://ravenconan.com/contact.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ravenconan.com/contact.html">
+<meta property="og:title" content="상담 신청과 상담 방식·위치 | 레이븐 탐정사무소">
+<meta property="og:locale" content="ko_KR">
+<meta name="description" content="카카오톡·텔레그램 또는 문의 양식으로 상담을 신청하세요. 수도권(서울·인천·경기)에서 의뢰인이 정한 장소로 찾아갑니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE 차분하고 정직한 사무소 홈페이지. 과장 없이, 서류처럼 또박또박
+   IDEA 사건 서류철: 첫 장은 밤의 까마귀, 이어지는 장은 결재 도장이 찍히는 공문서
+   PICTURE 밤하늘·달·가지 위에 내려앉는 까마귀(의뢰인 페이지와 같은 그림), 아래 진행 5단계 도장 경로
+   COLOUR 첫 화면은 밤 잉크 #141210, 본문은 스톤 바탕, 벽돌색 도장 #c8371e를 강조에만; 밤 테마는 #171513
+   TYPE Noto Sans KR 900 제목 + Noto Sans KR 본문 (의뢰인 페이지와 동일)
+   LAYOUT 위 메뉴 한 줄, 첫 화면은 제목·버튼 + 까마귀 장면, 폰에서는 제목→그림→버튼 순서로 쌓기 */
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--ink:light-dark(#141210,#ece8e2);--mut:light-dark(#5d5750,#a59d93);--pan:light-dark(#fff,#221f1c);--line:light-dark(#cfc9c1,#3a3530);--red:light-dark(#c8371e,#ef6a4f);--soft:light-dark(#f6f3ef,#2b2723);--night:#141210;--moon:#ece8e2}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+h1,h2,h3,summary{text-wrap:balance}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-weight:900;letter-spacing:-.02em;line-height:1.1;text-wrap:balance;margin:0 0 12px}
+h2{font-size:clamp(28px,3.6vw,40px)}
+h3{font-size:18px;margin:0 0 8px;line-height:1.35}
+p{margin:0 0 10px}
+.lead{font-size:17px;max-width:40em;color:var(--mut);margin-bottom:24px}
+.mut{color:var(--mut)}.sm{font-size:14px}
+a{color:inherit}
+.draft{background:var(--red);color:#fff;font-size:14px;padding:8px max(5vw,16px);text-align:center}
+/* 메뉴 */
+.top{position:sticky;top:0;z-index:5;background:var(--night);color:var(--moon);border-bottom:1px solid #2e2a26}
+.top .wrap{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;padding:10px max(5vw,16px)}
+.logo{font-weight:900;font-size:18px;text-decoration:none;color:var(--moon);white-space:nowrap;display:flex;align-items:center;gap:8px}
+.logo svg{width:28px;height:28px}
+.menu{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.menu a{flex:none;color:#cfc8bd;text-decoration:none;padding:10px;font-size:15px;min-height:44px;display:flex;align-items:center}
+.menu a:hover{color:#fff}
+.cta{flex:none;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:10px 16px;min-height:44px;display:flex;align-items:center;border-radius:2px}
+.acts{display:flex;gap:8px;flex:none;margin-left:auto}
+.cta.mine{background:transparent;color:var(--moon);border:1px solid #8a8178}
+.cta.mine:hover{border-color:var(--moon)}
+@media(max-width:760px){.menu{order:3;flex-basis:100%}.top .wrap{padding-block:6px}}
+@media(max-width:420px){.logo .lt{display:none}.logo{font-size:17px}.acts{gap:6px}.cta{padding:8px 10px;font-size:14px}}
+/* 첫 화면 */
+.hero{background:var(--night);color:var(--moon);padding-top:clamp(32px,5vw,64px);padding-bottom:0}
+.hero .wrap{display:grid;gap:12px 40px;align-items:end}
+@media(min-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}}
+.hero h1{font-size:clamp(34px,5.4vw,60px);margin-bottom:16px;word-break:keep-all}
+.hero p{color:#bdb5aa;max-width:32em;font-size:17px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 8px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 22px;font-weight:700;text-decoration:none;border:2px solid var(--moon);color:var(--moon);border-radius:2px}
+.btn.line{border-color:var(--ink);color:var(--ink)}
+.btn.fill{background:var(--red);border-color:var(--red);color:#fff}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;list-style:none;padding:18px 0 32px;margin:0;color:#bdb5aa;font-size:15px}
+.facts li::before{content:"✓ ";color:#ef6a4f;font-weight:900}
+.scene{position:relative;aspect-ratio:16/10;max-height:440px;width:100%}
+.hero-ph{position:relative;margin:0 0 32px;justify-self:center;width:min(100%,420px)}
+.hero-ph img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+@media(max-width:899px){.hero-ph{width:100%;max-width:520px}.hero-ph img{aspect-ratio:4/3;object-fit:cover;object-position:50% 18%}}
+.scene svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+@media(max-width:899px){.scene{order:-1;max-height:260px;aspect-ratio:16/9}.hero .txt{order:0}}
+.moon{fill:#ece8e2;opacity:.1}.moon2{fill:#ece8e2;opacity:.05}
+.branch{fill:none;stroke:#5b534a;stroke-width:5;stroke-linecap:round}.branch.tw{stroke-width:3}
+.cbody{fill:#2c2723;stroke:#6a6157;stroke-width:1.3;stroke-linejoin:round}
+.cwing{fill:#3a342e}
+.cleg{stroke:#5b534a;stroke-width:2.6;stroke-linecap:round;fill:none}
+.ceye{fill:#e9e2d4}
+.cwo{opacity:0}
+.tower{fill:#1f1c19}.win{fill:#e9c46a;opacity:.55}
+@media(prefers-reduced-motion:no-preference){
+.cfly{animation:cfly 1.7s cubic-bezier(.22,.7,.3,1) .3s both}
+.cwo{transform-box:view-box;transform-origin:152px 106px;opacity:1;animation:cflap .17s ease-in-out .3s 10 alternate,copen 1.65s linear .3s both}
+.cwing{animation:cshow 0s linear 1.95s both}
+.chead{transform-box:view-box;transform-origin:136px 102px;animation:ctilt 8s ease-in-out 3s infinite}
+.ceye{transform-box:fill-box;transform-origin:center;animation:cblink 4.2s linear 2.4s infinite}}
+@keyframes cfly{0%{transform:translate(260px,-150px) rotate(-8deg)}70%{transform:translate(-4px,3px) rotate(2deg)}86%{transform:translate(1px,-2px)}100%{transform:none}}
+@keyframes cflap{from{transform:rotate(-10deg)}to{transform:rotate(68deg)}}
+@keyframes cshow{from{opacity:0}to{opacity:1}}
+@keyframes copen{0%,97%{opacity:1}100%{opacity:0}}
+@keyframes ctilt{0%,74%,100%{transform:none}79%,88%{transform:rotate(-13deg)}}
+@keyframes cblink{0%,93%,100%{transform:none}96%{transform:scaleY(.1)}}
+/* 공통 블록 */
+.pan{background:var(--pan);border:1px solid var(--line);padding:clamp(18px,2.4vw,28px)}
+.cols{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,18em),1fr))}
+@media(min-width:1000px){.safe .cols{grid-template-columns:repeat(3,1fr)}}
+.eg{font-size:14px;color:var(--mut);border-top:1px dashed var(--line);padding-top:10px;margin-top:12px}
+.blank{color:var(--mut);border-bottom:1.5px dashed var(--mut);white-space:nowrap}
+ul.plain{margin:0;padding-left:1.2em}ul.plain li{margin:4px 0}
+.alt{background:var(--soft)}
+.ask{background:var(--night);color:var(--moon)}.ask .wrap{display:grid;gap:8px 32px;align-items:center;grid-template-columns:repeat(auto-fit,minmax(min(100%,22em),1fr))}.ask p.q{color:var(--moon);font-size:clamp(22px,2.6vw,30px);font-weight:900;margin:0 0 6px;line-height:1.25}.ask p{margin:0;color:#bdb5aa}.ask .btns{margin:0}.ask .sm{grid-column:1/-1;font-size:13px;color:#a59d93}.chnote{font-size:13px;color:var(--mut);margin-top:6px}.prep ul{margin:0;padding-left:1.2em}.prep li{margin:6px 0}
+
+/* 진행 5단계 */
+.route{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}
+.route li{position:relative;padding:70px 10px 0;text-align:center}
+.route li::before{content:"";position:absolute;top:27px;left:0;right:0;height:6px;background:var(--ink)}
+.route li:first-child::before{left:50%}.route li:last-child::before{right:50%}
+.st{position:absolute;top:2px;left:50%;transform:translateX(-50%) rotate(-6deg);width:56px;height:56px;border-radius:50%;border:3px solid var(--red);color:var(--red);background:var(--bg);display:grid;place-items:center;font-weight:900;font-size:22px;z-index:1}
+.route b{display:block;font-size:17px;margin-bottom:4px}
+.route span{font-size:14px;color:var(--mut);display:block;line-height:1.45}
+.route em{font-style:normal;display:block;font-size:13px;margin-top:6px;color:var(--ink);font-weight:500}
+@media(max-width:700px){.route{grid-template-columns:minmax(0,1fr)}.route li{text-align:left;padding:0 0 22px 76px;min-height:74px}.route li::before{top:0;bottom:0;left:27px;right:auto;width:6px;height:auto}.route li:first-child::before{left:27px;top:28px}.route li:last-child::before{right:auto;bottom:auto;height:28px}.st{left:2px;transform:rotate(-6deg)}}
+/* 거절 */
+.no{background:var(--night);color:var(--moon)}
+.no .lead{color:#bdb5aa}
+.no .pan{background:#1f1c19;border-color:#3a3530;color:var(--moon)}
+.no .mut,.no .eg{color:#a59d93}
+.xlist{list-style:none;margin:0;padding:0}
+.xlist li{padding:10px 0 10px 34px;position:relative;border-bottom:1px solid #3a3530}
+.xlist li::before{content:"✕";position:absolute;left:4px;top:9px;color:#ef6a4f;font-weight:900}
+.olist{list-style:none;margin:0;padding:0}
+.olist li{padding:10px 0 10px 34px;position:relative;border-bottom:1px solid #3a3530}
+.olist li::before{content:"✓";position:absolute;left:4px;top:9px;color:#8fd1a8;font-weight:900}
+.olist b{display:block}
+.stamp{display:inline-block;border:3px solid #ef6a4f;color:#ef6a4f;font-weight:900;padding:6px 14px;transform:rotate(-4deg);margin:4px 0 14px}
+/* 표 */
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700}
+th,td{word-break:keep-all;overflow-wrap:break-word}
+tr>th:first-child{white-space:nowrap;padding-right:14px}
+.price tr>th:first-child{white-space:normal}
+td.n{text-align:right;white-space:nowrap}
+/* 질문 */
+.faqg{display:grid;gap:8px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,26em),1fr));align-items:start}.fq h3{margin:22px 0 2px;color:var(--red);font-size:15px;letter-spacing:.02em}
+details{border-bottom:1px solid var(--line);padding:4px 0}
+summary{cursor:pointer;font-weight:700;padding:12px 0;min-height:44px;list-style:none;display:flex;gap:10px;align-items:flex-start}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";color:var(--red);font-weight:900;width:1em;flex:none}
+details[open] summary::before{content:"−"}
+details>div{padding:0 0 14px 1.6em;color:var(--ink)}
+/* 오시는 길 */
+.addr{font-size:clamp(20px,2.4vw,26px);font-weight:900;line-height:1.35;margin:6px 0 14px}
+.maps{display:flex;flex-wrap:wrap;gap:10px}
+.maps a{border:2px solid var(--ink);padding:10px 16px;min-height:44px;display:inline-flex;align-items:center;font-weight:700;text-decoration:none}
+.mapw th{white-space:nowrap;padding-right:16px}
+.mapw{display:grid;gap:24px 48px;align-items:start;grid-template-columns:repeat(auto-fit,minmax(min(100%,22em),1fr))}
+.pin{display:grid;place-items:center;min-height:220px;background:var(--night);color:var(--moon);position:relative;overflow:hidden}
+.pin svg{width:100%;height:100%;position:absolute;inset:0}
+.pin p{position:relative;font-weight:900;font-size:18px;background:var(--night);padding:6px 12px;margin:0;align-self:end;margin-bottom:18px}
+/* 폼 */
+label{display:block;font-weight:500;margin:14px 0 4px}
+input[type=text],select,textarea{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1.5px solid var(--line);background:var(--pan);color:var(--ink);border-radius:2px}
+textarea{min-height:120px;resize:vertical}
+.ck{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:10px 0;cursor:pointer}
+.ck input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--red)}
+button{font:inherit;font-weight:700;min-height:48px;padding:12px 22px;border:2px solid var(--red);background:var(--red);color:#fff;cursor:pointer;border-radius:2px}
+button.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.err{color:var(--red);font-weight:700;font-size:14px;min-height:1.4em;margin-top:8px}
+#out{white-space:pre-wrap;background:var(--soft);border:1px solid var(--line);padding:14px;font-size:15px;margin:12px 0}
+.privacy table th{width:8.5em;white-space:nowrap}
+.warn{border-left:4px solid var(--red);padding:10px 14px;background:var(--pan);font-size:15px;margin-top:16px}
+/* 푸터 */
+footer{background:var(--night);color:#bdb5aa;font-size:14px}
+footer b{color:var(--moon)}
+footer dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 16px;margin:12px 0}
+footer dt{color:#8e867c}footer dd{margin:0}
+footer .blank{color:#a59d93;border-color:#6a6157}
+@media(max-width:600px){table{font-size:14px}th,td{padding:8px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0}.stack td::before{content:attr(data-l);display:block;font-size:13px;color:var(--mut)}.privacy table th{width:6.5em;white-space:normal}}
+
+.morecards a.pan{display:block;text-decoration:none;color:inherit}
+.morecards a.pan:hover{border-color:var(--red)}
+.morecards h3{color:var(--red)}
+.menu a[aria-current=page]{color:#fff;box-shadow:inset 0 -2px 0 var(--red)}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<div class="draft">개업 준비용 시안입니다. 점선 칸은 확정되면 채울 정보이며, 법적 문구는 변호사 검토 전입니다.</div>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html#top" aria-label="레이븐 탐정사무소 처음으로">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#c8371e"/><path d="M7 18c2-6 8-8 13-5l6-2-4 4c0 5-5 8-10 7l-5 3 2-4c-1-1-2-2-2-3z" fill="#141210"/><circle cx="12" cy="16" r="1.3" fill="#ece8e2"/></svg>
+    레이븐<span class="lt"> 탐정사무소</span></a>
+  <nav class="menu" aria-label="홈페이지 메뉴">
+    <a href="process.html">진행 절차</a><a href="method.html">조사 방법</a><a href="cost.html">비용·환불</a><a href="faq.html">자주 묻는 질문</a><a href="contact.html" aria-current="page">상담 신청·위치</a>
+  </nav>
+  <div class="acts"><a class="cta mine" href="https://api.ravenconan.com/portal" title="계약하신 분: 사건번호와 PIN으로 견적·계약서·보고서 확인">내 의뢰 확인</a><a class="cta" href="contact.html#contact">상담 신청</a></div>
+</div></header>
+
+<main id="top">
+<section class="band alt" id="map"><div class="wrap">
+  <h2>상담은 의뢰인이 편한 곳에서 만나 진행합니다</h2>
+  <p class="lead">사무실로 오실 필요가 없습니다. 상담 문의를 남기시면 레이븐이 직접 연락드리고, 의뢰인이 편하고 안전한 장소와 시간을 정해 대표가 직접 찾아갑니다.</p>
+  <div class="mapw">
+    <div>
+      <p class="mut" style="margin:0">사무소 주소 (서류 수령·우편용)</p>
+      <p class="addr">경기도 광명시 새빛공원로 67<br>자이타워 A동 1928호</p>
+      <div class="maps">
+        <a href="https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B4%91%EB%AA%85%EC%8B%9C%20%EC%83%88%EB%B9%9B%EA%B3%B5%EC%9B%90%EB%A1%9C%2067" target="_blank" rel="noopener">네이버 지도에서 보기</a>
+        <a href="https://map.kakao.com/?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B4%91%EB%AA%85%EC%8B%9C%20%EC%83%88%EB%B9%9B%EA%B3%B5%EC%9B%90%EB%A1%9C%2067" target="_blank" rel="noopener">카카오맵에서 보기</a>
+      </div>
+    </div>
+    <div>
+      <div class="scroll"><table>
+        <tr><th>상담 시간</th><td>매일 오전 9시 ~ 오후 9시 (연중무휴)</td></tr>
+        <tr><th>만나는 방식</th><td>카카오톡 채널·텔레그램으로 상담 신청 → 레이븐이 직접 연락 → 장소·시간 약속 → 대면 상담. 사무실 방문 상담은 하지 않습니다.</td></tr>
+        <tr><th>찾아가는 지역</th><td>수도권(서울·인천·경기)만 찾아갑니다. 수도권 밖은 맡지 않습니다.</td></tr>
+      </table></div>
+    </div>
+  </div>
+</div></section>
+
+
+<section class="band" id="contact"><div class="wrap">
+  <h2>상담 신청</h2>
+  <div class="btns" style="margin:4px 0 6px"><a class="btn fill" data-ch="kakao" href="#contact">카카오톡으로 상담 신청</a><a class="btn line" data-ch="tg" href="#contact">텔레그램으로 상담 신청</a></div>
+  <p class="chnote">텔레그램: <a href="https://t.me/Raven_Conan" target="_blank" rel="noopener">@Raven_Conan</a> · 카카오톡 채널: <span class="blank">개설 후 연결</span> · 아래 양식으로 남기셔도 됩니다.</p>
+  <p class="lead">카카오톡 채널이나 텔레그램으로 먼저 상담 신청을 남겨 주시면 가장 빠릅니다. 이 양식으로 문의를 남기셔도 레이븐이 직접 연락드립니다. 통화로 사정을 간단히 듣고, 만날 장소와 시간을 함께 정합니다. 남겨 주신 내용은 상담 목적에만 쓰고, 의뢰하지 않으시면 바로 지웁니다.</p>
+  <div class="cols" style="align-items:start">
+    <form class="pan" id="f" novalidate>
+      <label for="nm">이름 또는 부를 호칭</label><input type="text" id="nm" autocomplete="name" placeholder="예) 김 선생님">
+      <label for="ct">연락받을 방법과 시간</label><input type="text" id="ct" placeholder="예) 문자 먼저, 평일 저녁 7시 이후">
+      <label for="pl">만나기 편한 지역 (선택)</label><input type="text" id="pl" placeholder="예) 광명역 근처 카페">
+      <label for="tp">의뢰 내용</label>
+      <select id="tp"><option>외도 의심 사실 확인</option><option>가출한 가족 소재 파악</option><option>보유 자료 정리·변호사 연계</option><option>기타·잘 모르겠음</option></select>
+      <label for="ms">상황 요약 (실명·주소 등은 상담 때 말씀해 주세요)</label>
+      <textarea id="ms" placeholder="예) 석 달 전부터 주말마다 외출이 잦고 설명이 맞지 않습니다. 어떤 방법이 가능한지 알고 싶습니다."></textarea>
+      <label class="ck"><input type="checkbox" id="c1"> <span>(필수) 아래 <a href="#privacy">개인정보 수집·이용 안내</a>를 읽고 동의합니다.</span></label>
+      <label class="ck"><input type="checkbox" id="c2"> <span>(필수) 위치추적·계정 열람·몰래 녹음 등 불법 수단을 요청하지 않으며, 레이븐이 그런 의뢰를 거절한다는 것을 알고 있습니다.</span></label>
+      <input type="text" id="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+      <button type="submit" id="sb">문의 보내기</button>
+      <p class="err" id="er" role="alert"></p>
+      <div id="res" hidden>
+        <p class="sm" id="resmsg"><b>지금은 온라인 접수가 연결되지 않았습니다.</b> 아래 내용을 복사해 카카오톡 채널이나 텔레그램 중 편한 곳으로 보내 주세요.</p>
+        <div id="out"></div>
+        <button type="button" class="ghost" id="cp">내용 복사</button>
+      </div>
+    </form>
+    <div>
+      <div class="pan">
+        <h3>연락처</h3>
+        <div class="scroll"><table>
+          <tr><th>카카오톡 채널</th><td><span class="blank">개설 후 기재</span></td></tr>
+          <tr><th>텔레그램</th><td><a href="https://t.me/Raven_Conan" target="_blank" rel="noopener">@Raven_Conan</a></td></tr>
+          <tr><th>계약 후 연락</th><td>의뢰인 전용 페이지에서 견적서·계약서·보고서를 주고받습니다. 이메일은 받지 않습니다.</td></tr>
+          <tr><th>상담 시간</th><td>매일 오전 9시 ~ 오후 9시 (연중무휴)</td></tr>
+          <tr><th>만나는 곳</th><td>의뢰인이 정한 장소로 찾아갑니다</td></tr>
+        </table></div>
+      </div>
+      <div class="warn"><b>지금 위험하신가요?</b> 폭력이나 위협이 있거나 가족의 안전이 걱정되면 먼저 112에 신고하세요. 탐정 의뢰보다 경찰 신고가 먼저입니다.</div>
+    </div>
+  </div>
+
+  <div class="pan privacy" id="privacy" style="margin-top:16px">
+    <h3>개인정보 수집·이용 안내</h3>
+    <div class="scroll"><table>
+      <tr><th>수집 항목</th><td>이름 또는 호칭, 연락받을 방법, 만나기 편한 지역, 의뢰 내용, 상황 요약</td></tr>
+      <tr><th>이용 목적</th><td>상담 회신, 상담 장소·시간 약속, 맡을 수 있는 일인지 검토</td></tr>
+      <tr><th>보유 기간</th><td>상담이 끝나면 바로 파기합니다. 다시 연락받기를 원하시면 동의를 받아 6개월간 보관합니다. 맡을 수 없는 의뢰로 거절한 경우에는 상담 내용은 지우고 날짜·연락처·거절 사유만 1년간 보관합니다. 계약하면 계약서에 정한 기간과 법령상 보존 기간 동안 보관합니다.</td></tr>
+      <tr><th>보관 장소·안전조치</th><td>온라인 문의는 외부 클라우드를 쓰지 않고 사무소가 직접 관리하는 컴퓨터에 암호화해 저장합니다. 주고받는 내용은 암호화(HTTPS)되고, 열람은 대표 한 명만 비밀번호로 할 수 있으며, 누가 언제 열람했는지 기록을 남깁니다.</td></tr>
+      <tr><th>메신저 상담</th><td>카카오톡·텔레그램 상담 내용도 상담 기록으로 보관하며 위 보유 기간이 지나면 파기합니다. 텔레그램은 일반 대화로만 상담합니다(자동 삭제되는 비밀대화 미사용).</td></tr>
+      <tr><th>제3자 제공</th><td>하지 않습니다. 법령이나 법원 명령에 따른 경우만 예외</td></tr>
+      <tr><th>동의 거부</th><td>동의하지 않으셔도 됩니다. 다만 이 양식으로는 문의를 남길 수 없으니 카카오톡 채널이나 텔레그램으로 문의해 주세요.</td></tr>
+      <tr><th>보호책임자</th><td>서광덕 (대표)</td></tr>
+    </table></div>
+    <p class="sm mut" style="margin-top:10px">전체 개인정보처리방침과 이용약관은 변호사 검토 후 빈칸 없이 게시합니다.</p>
+  </div>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">
+  <b>레이븐(Raven) 탐정사무소</b>
+  <dl>
+    <dt>주소</dt><dd>경기도 광명시 새빛공원로 67 자이타워 A동 1928호</dd>
+    <dt>대표</dt><dd>서광덕 (탐정사 1급, 민간자격)</dd>
+    <dt>상담 시간</dt><dd>매일 오전 9시 ~ 오후 9시 (연중무휴) · 의뢰인이 정한 장소에서 대면 상담</dd>
+    <dt>사업자등록번호</dt><dd><span class="blank">등록 후 기재</span></dd>
+    <dt>개인정보 보호책임자</dt><dd>서광덕 (대표)</dd>
+    <dt>의뢰인 전용</dt><dd><a href="https://api.ravenconan.com/portal">내 사건 보기</a> (계약하신 분께 드린 사건번호·PIN으로 견적·계약서·보고서 확인)</dd>
+  </dl>
+  <p>레이븐은 신용정보법에 따라 '탐정' 명칭을 쓰는 민간조사 사무소이며, 국가 기관이나 국가 자격 기관이 아닙니다. 결과를 보장하지 않으며 불법 수단을 쓰지 않습니다.</p>
+  <p>© 2026 레이븐 탐정사무소</p>
+</div></footer>
+
+<script>
+{
+  // 밤하늘 별과 먼 건물 실루엣
+  let s=7;const r=()=>(s=s*16807%2147483647)/2147483647;
+  const sky=document.getElementById('sky')||{};
+  let h='';
+  for(let i=0;i<26;i++){const x=(r()*320).toFixed(1),y=(r()*110).toFixed(1);h+=`<circle cx="${x}" cy="${y}" r="${(r()*.9+.3).toFixed(2)}" fill="#ece8e2" opacity="${(r()*.4+.15).toFixed(2)}"/>`}
+  const tw=[[18,92,26],[48,70,22],[74,104,30],[286,84,24],[302,110,20]];
+  for(const [x,y,w] of tw){h+=`<rect class="tower" x="${x}" y="${y}" width="${w}" height="${200-y}"/>`;for(let yy=y+8;yy<190;yy+=10)for(let xx=x+4;xx<x+w-4;xx+=7)if(r()<.22)h+=`<rect class="win" x="${xx}" y="${yy}" width="3" height="4"/>`}
+  sky.innerHTML=h;
+
+  const city=document.getElementById('city')||{};
+  let c='';
+  for(let x=-10;x<410;){const w=24+r()*30,ht=60+r()*120,tall=x>170&&x<230;const hh=tall?190:ht;c+=`<rect x="${x.toFixed(0)}" y="${(240-hh).toFixed(0)}" width="${w.toFixed(0)}" height="${hh.toFixed(0)}" fill="${tall?'#2c2723':'#1f1c19'}"/>`;for(let yy=240-hh+8;yy<232;yy+=12)for(let xx=x+5;xx<x+w-5;xx+=8)if(r()<.18)c+=`<rect x="${xx.toFixed(0)}" y="${yy.toFixed(0)}" width="3" height="5" fill="#e9c46a" opacity=".5"/>`;x+=w+4}
+  city.innerHTML=c;
+
+  // 상담 문의: 사무소 서버(맥미니)로 바로 보내고, 서버에 닿지 않으면 복사해서 보내도록 안내
+  const $=id=>document.getElementById(id);
+  // 홈페이지는 깃허브 페이지(ravenconan.com), 문의 받는 곳은 맥미니(api.ravenconan.com)
+  const API=(location.hostname==='api.ravenconan.com'||location.hostname==='127.0.0.1'||location.hostname==='localhost')?'':'https://api.ravenconan.com';
+  const sent=()=>{$('f').querySelectorAll('input,select,textarea,#sb').forEach(x=>x.disabled=true);$('res').hidden=false;$('out').hidden=true;$('cp').hidden=true;
+    $('resmsg').innerHTML='<b>문의가 접수되었습니다.</b> 적어 주신 연락 방법과 시간에 맞춰 레이븐이 직접 연락드립니다. 급한 위험이 있으면 112에 먼저 신고해 주세요.';};
+  $('f')&&$('f').addEventListener('submit',async e=>{
+    e.preventDefault();
+    const er=$('er');er.textContent='';
+    if(!$('ms').value.trim()){er.textContent='상황 요약을 한두 줄이라도 적어 주세요.';$('ms').focus();return}
+    if(!$('c1').checked||!$('c2').checked){er.textContent='필수 확인 두 가지에 체크해 주세요.';return}
+    const d={name:$('nm').value.trim(),contact:$('ct').value.trim(),area:$('pl').value.trim(),type:$('tp').value,msg:$('ms').value.trim(),consent:true,lawful:true,website:$('hp').value};
+    if(/^https?:$/.test(location.protocol)){
+      $('sb').disabled=true;$('sb').textContent='보내는 중…';
+      try{
+        const r=await fetch(API+'/api/inquiry',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});
+        const j=await r.json().catch(()=>({}));
+        if(r.ok&&j.ok){sent();return}
+        if(r.status===429||r.status===400){er.textContent=j.msg||'보내지 못했습니다.';$('sb').disabled=false;$('sb').textContent='문의 보내기';return}
+      }catch(_){}
+      $('sb').disabled=false;$('sb').textContent='문의 보내기';
+    }
+    $('out').hidden=false;$('cp').hidden=false;
+    $('out').textContent=`[레이븐 탐정사무소 상담 문의]\n호칭: ${d.name||'(미기재)'}\n연락 방법: ${d.contact||'(미기재)'}\n만날 지역: ${d.area||'(미기재)'}\n의뢰 내용: ${d.type}\n상황: ${d.msg}\n개인정보 수집·이용 동의, 불법 수단 미요청 확인 완료`;
+    $('res').hidden=false;
+  });
+  $('f')&&$('cp').addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText($('out').textContent);$('cp').textContent='복사했습니다'}
+    catch(_){$('cp').textContent='복사가 막혀 있어요. 글을 길게 눌러 복사해 주세요'}
+  });
+}
+</script>
+<script>
+// 카카오톡 채널·텔레그램 주소가 생기면 여기 두 칸만 채우면 모든 상담 신청 버튼이 그 주소로 연결됩니다.
+const CH={kakao:'',tg:'https://t.me/Raven_Conan'};
+for(const a of document.querySelectorAll('[data-ch]')){const u=CH[a.dataset.ch];if(u){a.href=u;a.target='_blank';a.rel='noopener'}}
+</script>
+</body>
+</html>
